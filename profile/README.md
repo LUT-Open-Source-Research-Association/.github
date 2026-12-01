@@ -22,4 +22,4 @@ Hello, everyone. I am [XiaoFan3689](https://github.com/xiaofan3689), the Preside
 
 --------------
 
-Send GitHub account/username/email and valid contact information (DingTalk, Feishu, QQ, WeChat, Wecom are all available) to your email xiaofan3689@qq.com Then wait for a reply
+Send GitHub account/username/email and valid contact information (DingTalk, Feishu, QQ, WeChat, Wecom are all available) to email xiaofan3689@qq.com Then wait for a reply
