@@ -1,10 +1,10 @@
 # 关于我们  About Us
 
-哈喽，各位好，我们是兰州理工大学开源程序研究协会。致力于发现github上的一些好玩、有趣、实用的开源程序，并利用现有AI进行优化，使之使用起来更流畅。团队目前还在持续招新，可留意校园资讯平台！以及其他渠道。期待你的加入~【本协会面向所有人招生，兰州理工大学在校生、毕业生、以及其余学校在校生、毕业生均可加入】
+哈喽，各位好，我们是兰州理工大学开源程序研究协会。致力于发现github上的一些好玩、有趣、实用的开源程序，并利用现有AI进行优化，使之使用起来更流畅。团队目前还在持续招新，可留意校园资讯平台！以及其他渠道。期待你的加入~所有人都可以加入我们（兰州理工大学在校生、毕业生、以及其余学校在校生、毕业生均可加入）
 
 -----------------------------------------------------------------------------------
 
-Hello everyone, we are the Open Source Program Research Association of Lanzhou University of Technology. Dedicated to discovering fun, interesting, and practical open-source programs on GitHub, and utilizing existing AI for optimization to make them smoother to use. The team is currently recruiting new members, please pay attention to the campus information platform! And other channels. Looking forward to your joining~Our association is open to all applicants, including students and graduates from Lanzhou University of Technology, as well as students and graduates from other schools
+Hello everyone, we are the Open Source Program Research Association of Lanzhou University of Technology. Dedicated to discovering fun, interesting, and practical open-source programs on GitHub, and utilizing existing AI for optimization to make them smoother to use. The team is currently recruiting new members, please pay attention to the campus information platform! And other channels. Looking forward to your joining~Anyone can join us (Lanzhou University of Technology students, graduates, as well as students and graduates from other schools can join)
 
 
 # 关于会长  About the President
