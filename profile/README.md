@@ -14,4 +14,4 @@ Hello everyone, we are the Open Source Program Research Association of Lanzhou U
 
 -------------------------
 
-Hello, hello. I am [XiaoFan3689](https://github.com/xiaofan3689), the President of the Open Source Program Research Association He is a science and engineering man and code farmer who loves programming and discovers interesting phenomena in life. He also knows a group of friends who also love programming in the field of programming. I hope to contribute my own strength to the open source community together!
+Hello, everyone. I am [XiaoFan3689](https://github.com/xiaofan3689), the President of the Open Source Program Research Association He is a science and engineering man and code farmer who loves programming and discovers interesting phenomena in life. He also knows a group of friends who also love programming in the field of programming. I hope to contribute my own strength to the open source community together!
