@@ -18,8 +18,8 @@ Hello, everyone. I am [XiaoFan3689](https://github.com/xiaofan3689), the Preside
 
 # 加入方式  Join method
 
-发送github账号和有效联系方式（钉钉、飞书、QQ、微信、企业微信均可）给邮箱 xiaofan3689@qq.com   然后等待回信、
+发送github账号/用户名/邮箱和有效联系方式（钉钉、飞书、QQ、微信、企业微信均可）给邮箱 xiaofan3689@qq.com   然后等待回信、
 
 --------------
 
-Send your GitHub account and valid contact information (DingTalk, Feishu, QQ, WeChat, Enterprise WeChat are all available) to your email xiaofan3689@qq.com Then wait for a reply
+Send GitHub account/username/email and valid contact information (DingTalk, Feishu, QQ, WeChat, Enterprise WeChat are all available) to your email xiaofan3689@qq.com Then wait for a reply
