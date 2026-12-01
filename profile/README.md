@@ -10,8 +10,8 @@ Hello everyone, we are the Open Source Program Research Association of Lanzhou U
 
 # 关于会长  About the President
 
-哈喽，你们好，我是会长 [XiaoFan3689](https://github.com/xiaofan3689)  是一个热爱编程，发现生活中有趣现象的理工男兼码农一位~ 在编程领域也认识一群同样热爱编程的朋友。希望各位为开源社区贡献出自己的一份力量！
+哈喽，你们好，我是会长 [XiaoFan3689](https://github.com/xiaofan3689)  是一个热爱编程，发现生活中有趣现象的理工男兼码农一位~ 在编程领域也认识一群同样热爱编程的朋友。希望共同为开源社区贡献出自己的一份力量！
 
 -------------------------
 
-Hello, hello. I am [XiaoFan3689](https://github.com/xiaofan3689), the President of the Open Source Program Research Association He is a science and engineering man and code farmer who loves programming and discovers interesting phenomena in life. He also knows a group of friends who also love programming in the field of programming. I hope everyone can contribute their efforts to the open source community!
+Hello, hello. I am [XiaoFan3689](https://github.com/xiaofan3689), the President of the Open Source Program Research Association He is a science and engineering man and code farmer who loves programming and discovers interesting phenomena in life. He also knows a group of friends who also love programming in the field of programming. I hope to contribute my own strength to the open source community together!
