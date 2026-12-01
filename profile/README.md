@@ -14,3 +14,12 @@ Hello everyone, we are the Open Source Program Research Association of Lanzhou U
 -------------------------
 
 Hello, everyone. I am [XiaoFan3689](https://github.com/xiaofan3689), the President of the Open Source Program Research Association He is a science and engineering man and code farmer who loves programming and discovers interesting phenomena in life. He also knows a group of friends who also love programming in the field of programming. I hope to contribute my own strength to the open source community together!
+
+
+# 加入方式  Join method
+
+发送github账号和有效联系方式（钉钉、飞书、QQ、微信、企业微信均可）给邮箱 xiaofan3689@qq.com   然后等待回信、
+
+--------------
+
+Send your GitHub account and valid contact information (DingTalk, Feishu, QQ, WeChat, Enterprise WeChat are all available) to your email xiaofan3689@qq.com Then wait for a reply
